@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+venv/
+.venv/
+.idea/
+.vscode/
+*.jsonl
+debug_evaluator.txt
+implementation_plan.md
+task.md
+walkthrough.md

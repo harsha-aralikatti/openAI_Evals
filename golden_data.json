@@ -1,0 +1,34 @@
+{
+  "weather_test_case": {
+    "expected_tool": "weather_api",
+    "expected_tool_sequence": [
+      "weather_api"
+    ],
+    "expected_reasoning": "We need the weather API to fetch current conditions."
+  },
+  "test_case_1": {
+    "expected_tool": "weather_api",
+    "expected_tool_sequence": [
+      "weather_api",
+      "calculator"
+    ],
+    "expected_reasoning": "The user asked for the temperature in Paris, so the weather API must be called first."
+  },
+  "test_case_2": {
+    "expected_tool": "search_database",
+    "expected_tool_sequence": [
+      "search_database"
+    ],
+    "expected_reasoning": "The agent needs to look up the user's order history from the internal database."
+  },
+  "email_test_case": {
+    "user_query": "Send an email to Karthikreddy.D@sonata-software.com saying the meeting is scheduled for tomorrow at 10 AM.",
+    "expected_parameters": {
+      "subject": "Meeting Scheduled for Tomorrow",
+      "to_email": [
+        "Karthikreddy.D@sonata-software.com"
+      ]
+    },
+    "expected_tool": "send_mail"
+  }
+}
